@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
 	<head>
-		<title>My Portfolio</title>
+		<title>Rashid's Portfolio</title>
 	</head>
 	<body>
 		<h1>My Portfolio</h1>
